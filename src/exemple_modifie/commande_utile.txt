@@ -1,0 +1,1 @@
+C:\Program Files (x86)\Dia\bin\dia.exe" -n -e diagramme_hd.png -t png-libart -s 4000x decorateur_modifie_fenetre_etendu.dia
